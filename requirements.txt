@@ -1,0 +1,8 @@
+streamlit>=1.32
+duckdb>=1.0
+pandas>=2.2
+plotly>=5.20
+requests>=2.31
+streamlit-autorefresh>=1.0
+zeroconf>=0.130
+mac-vendor-lookup>=0.1.12

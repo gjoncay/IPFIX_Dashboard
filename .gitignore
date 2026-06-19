@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Captured NetFlow data — raw router exports
+nfcapd.*
+
+# Derived/cached state: parquet store, JSON caches, downloaded threat feeds.
+# Contains personal network traffic — do not commit.
+cache/
+
+# Local editor/agent config
+.claude/
